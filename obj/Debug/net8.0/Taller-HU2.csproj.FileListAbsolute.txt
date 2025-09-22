@@ -1,0 +1,14 @@
+/home/zamir-estrada/Documents/C#/Taller-HU2/bin/Debug/net8.0/Taller-HU2
+/home/zamir-estrada/Documents/C#/Taller-HU2/bin/Debug/net8.0/Taller-HU2.deps.json
+/home/zamir-estrada/Documents/C#/Taller-HU2/bin/Debug/net8.0/Taller-HU2.runtimeconfig.json
+/home/zamir-estrada/Documents/C#/Taller-HU2/bin/Debug/net8.0/Taller-HU2.dll
+/home/zamir-estrada/Documents/C#/Taller-HU2/bin/Debug/net8.0/Taller-HU2.pdb
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/Taller-HU2.GeneratedMSBuildEditorConfig.editorconfig
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/Taller-HU2.AssemblyInfoInputs.cache
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/Taller-HU2.AssemblyInfo.cs
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/Taller-HU2.csproj.CoreCompileInputs.cache
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/Taller-HU2.dll
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/refint/Taller-HU2.dll
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/Taller-HU2.pdb
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/Taller-HU2.genruntimeconfig.cache
+/home/zamir-estrada/Documents/C#/Taller-HU2/obj/Debug/net8.0/ref/Taller-HU2.dll
